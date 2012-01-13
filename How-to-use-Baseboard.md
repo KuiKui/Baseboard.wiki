@@ -1,3 +1,8 @@
+## Campfire project configuration
+
+
+## Baseboard screen
+
 ![Image](http://img32.imageshack.us/img32/6506/capturegwo.png)
 
 In this example, we have 3 projects (Baseboard, RESTConnection, Foo).
