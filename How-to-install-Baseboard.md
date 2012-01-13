@@ -5,6 +5,7 @@ git clone git://github.com/pmsipilot/Baseboard.git
 cd Baseboard
 ```
 
+##Configure your webserver
 
 ##Configure the project
 ```
