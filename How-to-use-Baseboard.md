@@ -10,6 +10,7 @@ Each todo item is quoted by the teammates, using the [planning poker](http://en.
 
 3. Planify
 The team leader creates milestones in basecamp, containing generally one feature. He estimates the developing time, based on : 
+
 * what's been quoted by the teammates 
 * the number of people he wants to affect on this feature
 * his own experience
