@@ -9,7 +9,8 @@ basecampRefreshInterval: 180
 hudsonRefreshInterval: 300
 showAvailableTeammates:  false
 fitScreen: true
-defaultFontSize: 20px
+defaultFontSize: 20
+maxFontSize: 27
 ```
 
 * __workdays__: days of the week you're working on your projects
@@ -18,7 +19,8 @@ defaultFontSize: 20px
 * __hudsonRefreshInterval__: interval for polling hudson test server
 * __showAvailableTeammates__: sets whether available teammates panel is displayed or not
 * __fitScreen__: sets whether the baseboard expands vertically to fill screen
-* __defaultFontSize__: if fitScreen is false, defines the default font size
+* __defaultFontSize__: if fitScreen is false, defines the default font size (in px)
+* __maxFontSize__: if fitScreen is true, defines the max font size (in px)
 
 
 ## Projects
