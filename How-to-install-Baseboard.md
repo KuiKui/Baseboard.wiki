@@ -7,7 +7,7 @@
 
 ## Configure the project
     cp config/config.yml.dist config/config.yml
-Edit this new file to [configure Baseboard] (https://github.com/pmsipilot/Baseboard/wiki/How-to-configure-Baseboard).
+Edit this new file to [configure Baseboard] (https://github.com/KuiKui/Baseboard/wiki/How-to-configure-Baseboard).
 
 ## Configure Apache
 With public directory : `/path/to/your/workspace/Baseboard/web`  
